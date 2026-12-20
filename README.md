@@ -6,6 +6,8 @@ My project for the Madad workshop (SDAIA Academy AE-306). I build a small data l
 
 📓 **Notebook:** [`notebooks/Madad.ipynb`](notebooks/Madad.ipynb)
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/mkalhuwirini-sys/madad-mkalhuwirini-sys/blob/main/notebooks/Madad.ipynb)
+
 > **Status:** Day 1 done ✅. Day 2 and Day 3 will be added to the same notebook.
 
 ## The problem
@@ -41,7 +43,7 @@ GOLD     one row per order per day, as known at 09:00 UTC  ← Day 2
 **Bronze** keeps the original line (`payload`) and the file name (`source_file`). Nothing is changed or deleted, so we can always trace any line back to its source. Bronze is a Delta table saved on disk, so it is still there in a new Spark session.
 
 ## How to run it
-1. Open [`notebooks/Madad.ipynb`](notebooks/Madad.ipynb) in Google Colab.
+1. Click the **Open in Colab** button above (it opens [`notebooks/Madad.ipynb`](notebooks/Madad.ipynb) in Google Colab).
 2. Go to **Runtime → Change runtime type → CPU**.
 3. Run the two Setup cells (`env` and `spark`). Wait for **Setup OK • Spark 4.0.1 • Delta 4.0.0 • UTC**. You need internet the first time. You do not need an API key, a GPU or anything paid.
 4. Run the Day 1 cells in order: `fixture`, then `query`.
