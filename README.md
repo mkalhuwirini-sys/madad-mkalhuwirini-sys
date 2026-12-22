@@ -2,7 +2,7 @@
 
 **Author:** Muhammad Khalid Alhuwirini (محمد خالد الهويريني)
 
-My project for the Madad workshop (SDAIA Academy AE-306). I build a small data lakehouse for order events using **PySpark** and **Delta Lake**.
+My project for the Madad workshop ([@SDAIAAcademy](https://github.com/SDAIAAcademy) · AE-306). I build a small data lakehouse for order events using **PySpark** and **Delta Lake**.
 
 📓 **Notebook:** [`notebooks/Madad.ipynb`](notebooks/Madad.ipynb)
 
@@ -148,4 +148,4 @@ notebooks/Madad.ipynb   my one project notebook
 ```
 
 ## Credits
-Starter notebook and fake data: [Madad workshop labs](https://github.com/almiyead-rgb/madad-ae306-data-engineering-labs). Course: [SDAIA Academy AE-306](https://sdaiaacademy.github.io/ae-306/).
+Starter notebook and fake data: [Madad workshop labs](https://github.com/almiyead-rgb/madad-ae306-data-engineering-labs). Course: [SDAIA Academy AE-306](https://sdaiaacademy.github.io/ae-306/) by [@SDAIAAcademy](https://github.com/SDAIAAcademy).
